@@ -20,8 +20,8 @@ To implement univariate Linear Regression to fit a straight line using least squ
 ```
 
 Program to implement univariate Linear Regression to fit a straight line using least squares.
-Developed by: PREMNATH D
-RegisterNumber: 212225230217 
+Developed by:RAYASH R
+RegisterNumber: 212224230226 
 
 import numpy as np
 import matplotlib.pyplot as plt
